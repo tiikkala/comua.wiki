@@ -3,7 +3,11 @@
 Our application idea is a tool for professional songwriters and other music industry professionals for deciding which kind of pop song would be likely to succeed in a specific geographical location. This information could be used for example in deciding localisation of the song, where to put marketing resources and in tour planning.
 
 The user gives as an input the features of the songs, and the app outputs a popularity index
-for each country. The indices are visualised as a heatmap.
+for each country. The index tells how popular a song with the selected features would be in the specific country. It is relative number derived by dividing the predicted number of streams in a year popular a song with these features would get with the total number streams that country had in our data set. 
+
+The indices are visualised as a heat map. Feature values can be adjusted with sliders.
+
+This is still an early demo version of the final product. The limitations of our model are discussed more in chapter 3.
 
 ## Data wrangling
 
