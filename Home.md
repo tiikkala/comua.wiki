@@ -1,4 +1,4 @@
-## Description of the app
+## 1. Description of the app
 
 Our application idea is a tool for professional songwriters and other music industry professionals for deciding which kind of pop song would be likely to succeed in a specific geographical location. This information could be used for example in deciding localisation of the song, where to put marketing resources and in tour planning.
 
@@ -9,7 +9,7 @@ The indices are visualised as a heat map. Feature values can be adjusted with sl
 
 This is still an early demo version of the final product. The limitations of our model are discussed more in chapter 3.
 
-## Data wrangling
+## 2. Data wrangling
 
 Our starting point with the data was a dataset published in [Kaggle](https://www.kaggle.com/edumucelli/spotifys-worldwide-daily-song-ranking/home) consisting of the daily ranking of the 200 most listened songs in 53 countries between 1st January 2017 and 9th January 2018. This data set contains more than 2 million rows, which comprises 6629 artists, 18598 songs and a total count of one hundred five billion streams. 
 
@@ -21,7 +21,7 @@ As we were not interested in the daily fluctuations of the top 200 lists, we agg
 
 The features of the audio-data consisted of continuous and categorical values. We decided to focus on continuous and semi-continuos (like tempo as integer) values because it made the task more reasonable considering the scale of the project. The categorical values also often where somewhat misleading as even though they where quite easily understood, they made oversimplified presentations of the songs. For example it is quite often that one pop song has many different keys and modes in different parts of the song and not only one as the data suggested. The same goes of course with continuous features also, but in their case it is more reasonable to express some kind of average value. Tempo can change totally inside a song but this happens very rarely in pop-music. Some extreme outliers are for example “Bohemian Rhapsody” by Queen an “Paranoid Android” by Radiohead. But this is evil data-science aimed at minimising risks for someone who already lives a safe life and not analysing interesting historically revolutionary songs.
 
-### Understanding the data
+### 3. Understanding the data
 
 1. There where lot's of challenges in order to understand what kind of data we had in hand and how it could be interpreted. Firstly it was not obvious what all those features actually were. How is liveness or acousticness measured in music? We had to take a somewhat blind leap here and take them as given because we found no open access to Spotify's analysis -function. Given more time we could have tried to make our own analysis based on cloning Spotify's function by machine learning. For now we had to accept that one must first make at least some kind of publish in Spotify in order to get the features out of a song. Fortunately two extremely important features in the data don't need any complex analysis, because song writers, record companies and other target groups certainly now what “tempo” value stands for and how it can be measured and “length” feature only requires a clock and someone to measure the length of the song.
 
