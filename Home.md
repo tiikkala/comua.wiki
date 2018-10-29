@@ -1,3 +1,7 @@
+## Description of the app
+
+
+
 ## Data wrangling
 
 Our starting point with the data was a dataset published in [Kaggle](https://www.kaggle.com/edumucelli/spotifys-worldwide-daily-song-ranking/home) consisting of the daily ranking of the 200 most listened songs in 53 countries between 1st January 2017 and 9th January 2018. This data set contains more than 2 million rows, which comprises 6629 artists, 18598 songs and a total count of one hundred five billion streams. 
