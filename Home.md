@@ -1,6 +1,9 @@
 ## Description of the app
 
+Our application idea is a tool for professional songwriters and other music industry professionals for deciding which kind of pop song would be likely to succeed in a specific geographical location. This information could be used for example in deciding localisation of the song, where to put marketing resources and in tour planning.
 
+The user gives as an input the features of the songs, and the app outputs a popularity index
+for each country. The indices are visualised as a heatmap.
 
 ## Data wrangling
 
